@@ -1,0 +1,23 @@
+This file represents an Excel template for Test Cases.
+It would typically contain columns for:
+- Test Case ID
+- Test Case Title
+- Module/Feature
+- Preconditions
+- Steps
+- Expected Result
+- Actual Result (to be filled during execution)
+- Status (Pass/Fail/Blocked/Skipped)
+- Comments
+- Tester
+- Date Executed
+- Priority (High/Medium/Low)
+- Severity (Critical/Major/Minor/Cosmetic)
+
+Key features would include:
+- Clear, unambiguous steps.
+- Detailed expected results.
+- Fields for tracking execution status and notes.
+- Filtering and sorting capabilities to manage large sets of test cases.
+
+To use this, you would open it in Microsoft Excel, fill in the test case details, and track execution results directly in the spreadsheet.
